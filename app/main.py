@@ -1,6 +1,9 @@
 from fastapi import FastAPI
-app =FastAPI()
+from app.api.employee import router as employee_router
 
-@app.get("/")
-def home():
-    return {'message':"hello world"}
+
+app = FastAPI()
+
+print(employee_router.routes)
+
+app.include_router(employee_router)
