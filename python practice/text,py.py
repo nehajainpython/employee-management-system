@@ -1,8 +1,11 @@
-name=["neha","abhu","jainmeha"]
-longest_name= ""
+employees = [
+    {"name": "John", "salary": 50000},
+    {"name": "Sara", "salary": 80000},
+    {"name": "Mike", "salary": 65000}
+]
 
-for i in name:
-    if len(i) >len(longest_name):
-        longest_name=i
+Total=0
 
-print(longest_name)        
+Total=[Total+emp["salary"] for emp in employees]
+
+print(Total)
